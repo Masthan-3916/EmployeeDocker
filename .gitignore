@@ -2,3 +2,6 @@ node_modules/
 dist/
 *.log
 .env.local
+.env
+__pycache__/
+*.py[cod]
